@@ -121,6 +121,7 @@ body,
   color: var(--muted);
 }
 .dev-pill {
+  font-size: 12px;
   background: rgb(255 255 255 / 0.08);
   color: var(--muted);
 }
@@ -155,6 +156,7 @@ body,
   background: #4a3f63;
 }
 .sheet-btn {
+  min-height: 44px;
   background: linear-gradient(180deg, #ffd45e, #c4851a);
   color: var(--accent-ink);
   box-shadow: 0 3px 0 var(--gold-lo);
