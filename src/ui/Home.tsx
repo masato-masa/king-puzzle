@@ -87,7 +87,7 @@ export function Home() {
           </button>
         </div>
 
-        <p className="home-progress">
+        <p className="home-progress" style={clearedCount === 0 ? { visibility: 'hidden' } : undefined}>
           クリア {clearedCount}/{LEVELS.length}　<img className="home-star" src={starOnArt} alt="" draggable={false} /> {starCount}/{LEVELS.length * 3}
         </p>
       </div>
